@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "flightlang"
-version = "0.1.0"
+version = "0.2.0"
 requires-python = ">=3.10"
 description = "A tiny DSL for drone missions."
 readme = "README.md"
@@ -35,3 +35,5 @@ flight = "flightlang.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
